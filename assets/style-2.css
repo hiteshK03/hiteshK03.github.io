@@ -124,3 +124,105 @@ a:hover {
           color: #111;
           text-decoration: underline;
     } */
+
+/* ---- News Scrollable Window ---- */
+.news-scroll-window {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #e8e8e8;
+    border-radius: 3px;
+    padding: 12px 14px 4px 14px;
+}
+
+.news-scroll-window::-webkit-scrollbar {
+    width: 4px;
+}
+
+.news-scroll-window::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.news-scroll-window::-webkit-scrollbar-thumb {
+    background: #ddd;
+    border-radius: 2px;
+}
+
+.news-scroll-window::-webkit-scrollbar-thumb:hover {
+    background: #bbb;
+}
+
+/* ---- News Timeline ---- */
+.news-timeline {
+    position: relative;
+    padding-left: 18px;
+    margin-top: 6px;
+}
+
+.news-timeline::before {
+    content: '';
+    position: absolute;
+    left: 4px;
+    top: 6px;
+    bottom: 6px;
+    width: 1px;
+    background: #ddd;
+}
+
+.news-item {
+    position: relative;
+    padding-bottom: 14px;
+    padding-left: 10px;
+}
+
+.news-item::before {
+    content: '';
+    position: absolute;
+    left: -17px;
+    top: 6px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #ddd;
+    border: 1px solid #ccc;
+}
+
+.news-item.latest::before {
+    background: #a00;
+    border-color: #a00;
+}
+
+.news-date {
+    font-size: 9pt;
+    color: #a00;
+    font-weight: 400;
+}
+
+.news-title {
+    font-size: 11pt;
+    color: #111;
+    font-weight: 400;
+    margin: 1px 0;
+}
+
+.news-desc {
+    font-size: 10pt;
+    color: #999;
+    margin: 0;
+}
+
+.news-tag {
+    display: inline-block;
+    font-size: 8pt;
+    padding: 1px 6px;
+    border-radius: 2px;
+    margin-top: 3px;
+    font-weight: 400;
+    border: 1px solid;
+}
+
+.news-tag-workshop { color: #a00; border-color: #a00; }
+.news-tag-paper { color: #2a7; border-color: #2a7; }
+.news-tag-talk { color: #07c; border-color: #07c; }
+.news-tag-hackathon { color: #e80; border-color: #e80; }
+.news-tag-milestone { color: #70a; border-color: #70a; }
+.news-tag-award { color: #da0; border-color: #da0; }
